@@ -1,0 +1,40 @@
+.containerList {
+  max-width: 400px;
+  margin: 5px auto;
+  padding: 8px;
+  border-radius: 4px;
+  background: #f9f9f9;
+  margin-left: 8px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.button {
+  padding: 4px 4px;
+  border: none;
+  border-radius: 4px;
+  background-color: #e74c3c;
+  color: white;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #c0392b;
+}
+
+.empty {
+  margin-top: 15px;
+  text-align: center;
+  color: #777;
+}

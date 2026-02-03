@@ -1,0 +1,36 @@
+.container {
+  text-align: center;
+  padding: 10px;
+  margin-left: 8px;
+}
+
+.image {
+  width: 240px;
+  margin-bottom: 4px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.button {
+  padding: 8px 8px;
+  font-size: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #f5f5f5;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.button:hover {
+  background-color: #e0e0e0;
+}
+
+.active {
+  background-color: #4caf50;
+  color: white;
+  border-color: #4caf50;
+}
